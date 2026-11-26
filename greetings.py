@@ -1,19 +1,7 @@
 from datetime import datetime
+with open("data/names.txt", "r", encoding="utf-8") as file:
+    for name in file:
+        print("Приємно пазнайомитись,", name)
+current_time = datetime.now (http://datetime.now/)()
 
-
-def main():
-    name = input("Як вас звати? ").strip()
-
-    if not name:
-        name = "друже"
-
-    print(f"Привіт, {name}! Радий вас бачити.")
-
-    now = datetime.now()
-    print(f"Поточний час: {now.strftime('%H:%M:%S')}")
-    print(f"Сьогоднішня дата: {now.strftime('%d.%m.%Y')}")
-
-
-if __name__ == "__main__":
-    main()
-    
+print(current_time)
