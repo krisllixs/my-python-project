@@ -1,1 +1,1 @@
-Hello! This is Python project about your information! I love Git and git hub!
+Hello! This is Python project about your information! I love Git and git hub! Very veryyyy!
