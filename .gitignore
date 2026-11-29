@@ -22,5 +22,5 @@ Thumbs.db
 *.tmp
 *.temp
 
-import.sym
+*secret.txt
 
